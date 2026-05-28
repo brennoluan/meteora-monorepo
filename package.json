@@ -8,8 +8,7 @@
     "graphql:generate": "npm --workspace apps/meteora-backend run graphql:generate"
   },
   "workspaces": [
-    "apps/*",
-    "libs/*"
+    "apps/*"
   ],
   "keywords": [],
   "author": "",
